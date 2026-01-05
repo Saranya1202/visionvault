@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.app {
+  width: 420px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  opacity: 0.85;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(18px);
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.btn-group {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.btn {
+  border: none;
+  padding: 10px 16px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.upload-btn {
+  background: white;
+  color: #203a43;
+}
+
+.camera-btn {
+  background: #00eaff;
+  color: black;
+}
+
+.btn:hover {
+  transform: scale(1.07);
+}
+
+video {
+  width: 100%;
+  border-radius: 15px;
+  display: none;
+  margin-top: 10px;
+}
+
+#captureBtn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 25px;
+  background: #00ffcc;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  display: none;
+}
+
+canvas {
+  display: none;
+}
+
+.status {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #00ffcc;
+}
+
+.preview img {
+  width: 100%;
+  border-radius: 15px;
+  margin-top: 15px;
+  display: none;
+}
+
+footer {
+  margin-top: 15px;
+  font-size: 13px;
+  opacity: 0.8;
+}

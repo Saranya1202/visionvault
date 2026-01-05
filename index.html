@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>VisionVault</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <h1>📷 VisionVault</h1>
+  <p class="subtitle">Smart Camera & Cloud Image Storage System</p>
+
+  <div class="card">
+
+    <div class="btn-group">
+      <label class="btn upload-btn">
+        📁 Upload Image
+        <input type="file" id="imageInput" hidden>
+      </label>
+
+      <button class="btn camera-btn" onclick="openCamera()">📸 Open Camera</button>
+    </div>
+
+    <video id="video" autoplay></video>
+    <button id="captureBtn" onclick="captureImage()">Capture Photo</button>
+
+    <canvas id="canvas"></canvas>
+
+    <div class="status" id="status"></div>
+
+    <div class="preview">
+      <img id="previewImg">
+    </div>
+
+  </div>
+
+  <footer>© 2026 VisionVault | Secure Cloud Image Upload</footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
